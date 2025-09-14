@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:my_app/Classes/Classes.dart';
 
 class WelcomeScreen extends StatelessWidget {
   const WelcomeScreen({super.key});
@@ -18,12 +19,13 @@ class WelcomeScreen extends StatelessWidget {
 
                 // Top illustration
                 // Replace the Image.network code with this:
+                const SizedBox(height: 100),
                 Image.asset(
-                  'D:\projects\flutter\my_app\assets\images\welcome_character.png', // Update with your actual image filename
+                  'assets/images/welcome_character.png', // Update with your actual image filename
                   height: 200,
                 ),
 
-                const SizedBox(height: 40),
+                const SizedBox(height: 100),
 
                 // Welcome text
                 const Text(
@@ -39,46 +41,19 @@ class WelcomeScreen extends StatelessWidget {
                   style: TextStyle(fontSize: 16, color: Colors.grey),
                 ),
 
-                const SizedBox(height: 60),
+                const SizedBox(height: 100),
 
-                // Sign Up button
-                ElevatedButton(
-                  onPressed: () {},
-                  style: ElevatedButton.styleFrom(
-                    backgroundColor: Colors.white,
-                    foregroundColor: Colors.black,
-                    minimumSize: const Size(double.infinity, 56),
-                    shape: RoundedRectangleBorder(
-                      borderRadius: BorderRadius.circular(30),
-                    ),
-                    elevation: 0,
-                  ),
-                  child: const Text(
-                    'Sign Up',
-                    style: TextStyle(fontSize: 16, fontWeight: FontWeight.bold),
-                  ),
+                Row(
+                  children: [
+                    // Sign Up button
+                    WhiteButton(onPressed: () {}),
+
+                    Padding(padding: EdgeInsets.only(left: 20)),
+
+                    // Login button
+                    GreenButton(onPressed: () {}),
+                  ],
                 ),
-
-                const SizedBox(height: 16),
-
-                // Login button
-                ElevatedButton(
-                  onPressed: () {},
-                  style: ElevatedButton.styleFrom(
-                    backgroundColor: Colors.green,
-                    foregroundColor: Colors.white,
-                    minimumSize: const Size(double.infinity, 56),
-                    shape: RoundedRectangleBorder(
-                      borderRadius: BorderRadius.circular(30),
-                    ),
-                    elevation: 0,
-                  ),
-                  child: const Text(
-                    'Login',
-                    style: TextStyle(fontSize: 16, fontWeight: FontWeight.bold),
-                  ),
-                ),
-
                 const SizedBox(height: 40),
 
                 // Guest Visit text button
